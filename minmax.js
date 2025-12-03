@@ -18,6 +18,8 @@ const cells = document.querySelectorAll(".cell");
 const resetBtn = document.getElementById("resetBtn");
 const clearBtn = document.getElementById("clearBtn");
 
+alert("Shuaib Tic Tac Toe")
+
 let gameBoard = ["", "", "", "", "", "", "", "", ""]
 
 let winningConditions = [
